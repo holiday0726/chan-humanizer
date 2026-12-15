@@ -1,0 +1,10 @@
+{
+  "name": "chan-humanizer",
+  "description": "AI 티 나는 글을 쓴 사람 글처럼 고치는 스킬. 영어권 humanizer에 한국어 번역체, 속 빈 동사, 가운뎃점과 하이픈 규칙을 더했다.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/holiday0726/chan-humanizer",
+  "repository": "https://github.com/holiday0726/chan-humanizer",
+  "keywords": ["skills", "writing", "humanizer", "korean"],
+  "author": { "name": "holiday0726" },
+  "license": "MIT"
+}

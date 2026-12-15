@@ -1,0 +1,15 @@
+{
+  "name": "chan-humanizer",
+  "description": "chan-humanizer 마켓플레이스",
+  "owner": { "name": "holiday0726" },
+  "plugins": [
+    {
+      "name": "chan-humanizer",
+      "description": "AI 티 나는 글을 쓴 사람 글처럼 고치는 스킬. 한국어 번역체 규칙 포함.",
+      "version": "1.0.0",
+      "source": "./",
+      "author": { "name": "holiday0726" },
+      "license": "MIT"
+    }
+  ]
+}
